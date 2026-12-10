@@ -487,12 +487,12 @@
 
         <form id="quizForm" onsubmit="return false;">
 
-            <!-- Pergunta 1 -->
+            <!-- Pergunta 1 (Correta: C) -->
             <div class="pergunta" id="q1box">
                 <p class="enunciado">1) 🏠 Na rota principal <code>@app.route("/")</code>, a função <code>home()</code> busca os registros com <code>entries = show_entry()</code> e retorna <code>render_template("index.html", entries=entries)</code>. O que esse retorno faz?</p>
-                <label class="opcao"><input type="radio" name="q1" value="a"> Renderiza o arquivo <code>index.html</code> e envia a variável <code>entries</code> para que a página exiba o histórico salvo.</label>
-                <label class="opcao"><input type="radio" name="q1" value="b"> Apaga todas as entradas antigas do banco antes de abrir a página inicial.</label>
-                <label class="opcao"><input type="radio" name="q1" value="c"> Converte o arquivo HTML inteiro em um número inteiro e retorna erro 400.</label>
+                <label class="opcao"><input type="radio" name="q1" value="a"> Apaga todas as entradas antigas do banco antes de abrir a página inicial.</label>
+                <label class="opcao"><input type="radio" name="q1" value="b"> Converte o arquivo HTML inteiro em um número inteiro e retorna erro 400.</label>
+                <label class="opcao"><input type="radio" name="q1" value="c"> Renderiza o arquivo <code>index.html</code> e envia a variável <code>entries</code> para que a página exiba o histórico salvo.</label>
                 <label class="opcao"><input type="radio" name="q1" value="d"> Apenas importa o módulo de IA sem exibir nenhuma interface visual ao usuário.</label>
             </div>
 
@@ -510,20 +510,20 @@
                 </div>
             </div>
 
-            <!-- Pergunta 3 -->
+            <!-- Pergunta 3 (Correta: D) -->
             <div class="pergunta" id="q3box">
                 <p class="enunciado">3) ⚠️ Quando <code>if not input_text:</code> é verdadeiro (o usuário enviou texto vazio), o servidor retorna <code>jsonify({"status": "error", "message": "..."}), 400</code>. O que significa o código HTTP <code>400</code>?</p>
-                <label class="opcao"><input type="radio" name="q3" value="a"> <strong>Bad Request (Requisição Inválida):</strong> indica que o cliente enviou dados incompletos ou vazios e o servidor não pôde processar.</label>
-                <label class="opcao"><input type="radio" name="q3" value="b"> <strong>OK (Sucesso):</strong> indica que a emoção foi prevista perfeitamente e salva no banco.</label>
-                <label class="opcao"><input type="radio" name="q3" value="c"> <strong>Redirect:</strong> redireciona automaticamente o usuário para uma página externa.</label>
-                <label class="opcao"><input type="radio" name="q3" value="d"> Indica que o servidor Flask foi desligado e precisa ser reinstalado.</label>
+                <label class="opcao"><input type="radio" name="q3" value="a"> <strong>OK (Sucesso):</strong> indica que a emoção foi prevista perfeitamente e salva no banco.</label>
+                <label class="opcao"><input type="radio" name="q3" value="b"> <strong>Redirect:</strong> redireciona automaticamente o usuário para uma página externa.</label>
+                <label class="opcao"><input type="radio" name="q3" value="c"> Indica que o servidor Flask foi desligado e precisa ser reinstalado.</label>
+                <label class="opcao"><input type="radio" name="q3" value="d"> <strong>Bad Request (Requisição Inválida):</strong> indica que o cliente enviou dados incompletos ou vazios e o servidor não pôde processar.</label>
             </div>
 
-            <!-- Pergunta 4 -->
+            <!-- Pergunta 4 (Correta: B) -->
             <div class="pergunta" id="q4box">
                 <p class="enunciado">4) 🎯 No bloco <code>else</code>, a função <code>predict(input_text)</code> é chamada e retorna dois valores: <code>predicted_emotion, predicted_emotion_img_url</code>. Como o Flask devolve esses dados ao JavaScript?</p>
-                <label class="opcao"><input type="radio" name="q4" value="a"> Empacotados em um objeto JSON através de <code>jsonify(...)</code> acompanhado do status HTTP <code>200</code> (sucesso).</label>
-                <label class="opcao"><input type="radio" name="q4" value="b"> Recarregando a página inteira com <code>render_template("index.html")</code> a cada letra digitada.</label>
+                <label class="opcao"><input type="radio" name="q4" value="a"> Recarregando a página inteira com <code>render_template("index.html")</code> a cada letra digitada.</label>
+                <label class="opcao"><input type="radio" name="q4" value="b"> Empacotados em um objeto JSON através de <code>jsonify(...)</code> acompanhado do status HTTP <code>200</code> (sucesso).</label>
                 <label class="opcao"><input type="radio" name="q4" value="c"> Salvando a imagem diretamente na área de trabalho do computador do usuário.</label>
                 <label class="opcao"><input type="radio" name="q4" value="d"> Retornando uma lista Python pura sem cabeçalhos HTTP ou formatação JSON.</label>
             </div>
@@ -542,12 +542,12 @@
                 </div>
             </div>
 
-            <!-- Pergunta 6 -->
+            <!-- Pergunta 6 (Correta: C) -->
             <div class="pergunta" id="q6box">
                 <p class="enunciado">6) 🔗 Por que a rota <code>/predict-emotion</code> especifica <code>methods=["POST"]</code> em vez de usar o padrão <code>GET</code>?</p>
-                <label class="opcao"><input type="radio" name="q6" value="a"> Porque o cliente está enviando um corpo JSON (<code>request.json</code>) com o texto digitado para ser processado pelo modelo de predição.</label>
-                <label class="opcao"><input type="radio" name="q6" value="b"> Porque o método <code>POST</code> impede que o Python importe arquivos externos como <code>model_prediction</code>.</label>
-                <label class="opcao"><input type="radio" name="q6" value="c"> Porque rotas <code>POST</code> só funcionam para exibir imagens estáticas sem texto.</label>
+                <label class="opcao"><input type="radio" name="q6" value="a"> Porque o método <code>POST</code> impede que o Python importe arquivos externos como <code>model_prediction</code>.</label>
+                <label class="opcao"><input type="radio" name="q6" value="b"> Porque rotas <code>POST</code> só funcionam para exibir imagens estáticas sem texto.</label>
+                <label class="opcao"><input type="radio" name="q6" value="c"> Porque o cliente está enviando um corpo JSON (<code>request.json</code>) com o texto digitado para ser processado pelo modelo de predição.</label>
                 <label class="opcao"><input type="radio" name="q6" value="d"> Porque o navegador bloqueia qualquer requisição <code>GET</code> feita em servidores locais Flask.</label>
             </div>
 
@@ -562,6 +562,21 @@
     </div>
 
     <script>
+        function embaralharAlternativas() {
+            document.querySelectorAll(".pergunta").forEach(box => {
+                const opcoes = Array.from(box.querySelectorAll("label.opcao"));
+                if (opcoes.length > 1) {
+                    for (let i = opcoes.length - 1; i > 0; i--) {
+                        const j = Math.floor(Math.random() * (i + 1));
+                        [opcoes[i], opcoes[j]] = [opcoes[j], opcoes[i]];
+                    }
+                    opcoes.forEach(op => box.appendChild(op));
+                }
+            });
+        }
+
+        window.addEventListener("DOMContentLoaded", embaralharAlternativas);
+
         function atualizarTelemetria() {
             const feitas = [
                 !!document.querySelector('input[name="q1"]:checked'),
@@ -583,12 +598,12 @@
 
         function corrigir() {
             const gabarito = {
-                q1: { tipo: "radio", resposta: "a", display: "a" },
+                q1: { tipo: "radio", resposta: "c", display: "c" },
                 q2: { tipo: "text",  resposta: "json", display: "json" },
-                q3: { tipo: "radio", resposta: "a", display: "a" },
-                q4: { tipo: "radio", resposta: "a", display: "a" },
+                q3: { tipo: "radio", resposta: "d", display: "d" },
+                q4: { tipo: "radio", resposta: "b", display: "b" },
                 q5: { tipo: "text",  resposta: "tolocaledatestring", display: "toLocaleDateString" },
-                q6: { tipo: "radio", resposta: "a", display: "a" }
+                q6: { tipo: "radio", resposta: "c", display: "c" }
             };
 
             let pontos = 0;
